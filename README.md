@@ -10,8 +10,8 @@ I'm passionate about building efficient systems and backend development.
 - Studying **Data Structures & Algorithms**
 
 ### 🛠️ Tech Toolbox
-![Golang]
-![Python]
+- Golang
+- Python
 
 ### 🎓 Education
 - **Degree:** Software Engineering (*Ingeniería en Informática*)
